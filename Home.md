@@ -1,1 +1,1 @@
-Welcome to the DuckCalcVyvoj wiki!
+repozitář pro vývoj skupinového projektu do IVS FIT - tým RDDG 
