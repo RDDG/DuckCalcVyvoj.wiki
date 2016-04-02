@@ -1,6 +1,6 @@
 ### 1. 4. 2016 ### 
 ***
-nahraný netbeans projekt matematické knihovny obsahující kostru tří tříd a testovací třídu
+nahraný netbeans projekt matematické knihovny ****DuckCalcMath**** obsahující kostru tří tříd a testovací třídu
 * class operation
   * realizuje matematické operace
 * class data
