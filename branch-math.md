@@ -7,4 +7,5 @@ nahraný netbeans projekt matematické knihovny obsahující kostru tří tříd
   * ukládání dat z main
 * class polozka
   * pro základní strukturu zásobníku
+
 ***
