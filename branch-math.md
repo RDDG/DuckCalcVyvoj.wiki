@@ -2,9 +2,9 @@
 ***
 nahraný netbeans projekt matematické knihovny obsahující kostru tří tříd a testovací třídu
 * class operation
-* * realizuje matematické operace
+  * realizuje matematické operace
 * class data
-* * ukládání dat z main
+  * ukládání dat z main
 * class polozka
-* * pro základní strukturu zásobníku
+  * pro základní strukturu zásobníku
 ***
