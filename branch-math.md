@@ -9,3 +9,7 @@ nahraný netbeans projekt matematické knihovny ****DuckCalcMath**** obsahujíc�
   * pro základní strukturu zásobníku
 
 ***
+### 7. 4. 2016 ###
+***
+nahrání návrhů na testy matematické knihovny
+***
