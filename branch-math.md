@@ -11,6 +11,6 @@ nahraný netbeans projekt matematické knihovny ****DuckCalcMath**** obsahujíc�
 ***
 ### 7. 4. 2016 ###
 ***
-* nahrání návrhů na testy matematické knihovny
-* úprava matematické knihovny tak, aby šla buildovat a připojit k main
+* nahrání návrhů na ****testy matematické**** knihovny
+* ****úprava**** matematické knihovny tak, aby šla ****buildovat**** a připojit k main
 ***
